@@ -201,3 +201,6 @@ def setup() -> int:
 
     qdrant_client.upsert(collection_name=COLLECTION_NAME, points=points)
     return len(points)
+
+if __name__ == "__main__":
+    print(f"Indexed {setup()} chunks")

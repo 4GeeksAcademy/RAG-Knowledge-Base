@@ -1,0 +1,82 @@
+[
+  {
+    "question": "Is there a fee if a patient cancels 12 hours before the appointment?",
+    "expected_source_document": "appointment-policy",
+    "expected_section": "Cancellation policy"
+  },
+  {
+    "question": "Do we charge Medicaid patients when they miss an appointment?",
+    "expected_source_document": "appointment-policy",
+    "expected_section": "Cancellation policy"
+  },
+  {
+    "question": "How soon can a patient usually get a routine appointment?",
+    "expected_source_document": "appointment-policy",
+    "expected_section": "Booking appointments"
+  },
+  {
+    "question": "When are appointment reminders sent, and can patients reschedule from them?",
+    "expected_source_document": "appointment-policy",
+    "expected_section": "Automated reminders"
+  },
+  {
+    "question": "What should I do with a patient who has missed three appointments this year?",
+    "expected_source_document": "appointment-policy",
+    "expected_section": "Repeated no-shows"
+  },
+  {
+    "question": "Is Medicaid accepted at our Georgia clinics?",
+    "expected_source_document": "insurance-coverage",
+    "expected_section": "United States (Texas, Florida, Georgia)"
+  },
+  {
+    "question": "What discount do uninsured patients get if they pay on the day?",
+    "expected_source_document": "insurance-coverage",
+    "expected_section": "United States (Texas, Florida, Georgia)"
+  },
+  {
+    "question": "Can NHS patients be seen at the London clinic?",
+    "expected_source_document": "insurance-coverage",
+    "expected_section": "United Kingdom (London and Manchester)"
+  },
+  {
+    "question": "A patient asks if we take Kaiser. Can I confirm their coverage?",
+    "expected_source_document": "insurance-coverage",
+    "expected_section": "Unlisted insurers"
+  },
+  {
+    "question": "How does a doctor refer a patient to a specialist inside the network?",
+    "expected_source_document": "referral-process",
+    "expected_section": "Standard referral process"
+  },
+  {
+    "question": "How long does an internal referral normally take to get an appointment?",
+    "expected_source_document": "referral-process",
+    "expected_section": "Target completed-referral time"
+  },
+  {
+    "question": "A patient has had no appointment options a week after their referral. Who do I escalate to?",
+    "expected_source_document": "referral-process",
+    "expected_section": "Escalation"
+  },
+  {
+    "question": "How are referrals to doctors outside HealthCore handled?",
+    "expected_source_document": "referral-process",
+    "expected_section": "Out-of-network referrals"
+  },
+  {
+    "question": "What does a new patient have to complete before their first visit?",
+    "expected_source_document": "new-patient-checklist",
+    "expected_section": "Before the first appointment"
+  },
+  {
+    "question": "What should a patient bring on the day of their first appointment?",
+    "expected_source_document": "new-patient-checklist",
+    "expected_section": "Documents the patient should bring on the day of the appointment"
+  },
+  {
+    "question": "Can a new patient still be seen if they didn't fill in the medical history form?",
+    "expected_source_document": "new-patient-checklist",
+    "expected_section": "Incomplete medical history form"
+  }
+]

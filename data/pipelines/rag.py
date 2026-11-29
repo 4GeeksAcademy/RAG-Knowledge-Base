@@ -100,3 +100,18 @@ def generate_answer(question: str, context: list[dict]) -> str:
         ],
     )
     return response.choices[0].message.content or ""
+
+
+# Full RAG pipeline: find the chunks, then write the answer.
+# Even with no chunks, the model writes the "not enough information" reply.
+def query(question: str) -> str:
+    """Answer a coordinator's question from the HealthCore knowledge base."""
+    context = retrieve(question)
+    return generate_answer(question, context)
+
+
+if __name__ == "__main__":
+    import sys
+
+    question = " ".join(sys.argv[1:]) or "What do I need to bring to my first appointment?"
+    print(query(question))
